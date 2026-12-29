@@ -40,7 +40,7 @@ Flashcards are useful for retaining definitions, facts and rules. They do not re
 
 ## Simple examples
 
-The examples below are independently worded and use elementary, widely known facts. They demonstrate card structure, not a curriculum.
+The examples below demonstrate card structure, not a curriculum.
 
 | Front | Back |
 | --- | --- |
@@ -63,6 +63,13 @@ Before adding or revising a card, ask:
 - Can the answer be produced from memory and graded in seconds?
 - Can any words be removed without losing accuracy?
 - Are the prerequisites established?
-- Is the content and its wording supported by an appropriate source or independently verified?
+- Is the answer factually correct, precise and complete for the question?
 
 If a card fails the check, clarify the question, shorten the answer, add the missing prerequisite or split the fact into separate cards.
+
+## Related guides
+
+- [Learn Factory](https://github.com/JohannesKnecht/learn_factory): Lesson and course design.
+- [Prerequisite Check](https://github.com/JohannesKnecht/prerequisite_check): Verification of required prior knowledge.
+- [Knowledge Graph](https://github.com/JohannesKnecht/knowledge_graph): Concepts, prerequisite edges and learning paths.
+- [OSBLP](https://github.com/JohannesKnecht/OpenScienceBasedLearningPlatform): Learning platform.
