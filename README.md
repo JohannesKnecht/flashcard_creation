@@ -34,6 +34,8 @@ Introduce vocabulary, notation and fundamental concepts before using them in oth
 
 A learner encountering a new card should not need to guess the meaning of an unfamiliar technical term.
 
+Use spaced retrieval of established facts to strengthen their availability from long-term memory. The aim is to reduce the effort of recalling foundational knowledge when tackling a dependent concept, leaving more working-memory capacity for the new idea. For practical skills, verify fluency through independent practice as well as recall. Follow the [Prerequisite Check](https://github.com/JohannesKnecht/prerequisite_check) for readiness decisions.
+
 ### 6. Practice skills separately
 
 Flashcards are useful for retaining definitions, facts and rules. They do not replace solving problems, performing experiments, writing programs or practicing a procedure. Use the appropriate learning activity for the skill itself.
