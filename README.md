@@ -34,7 +34,7 @@ Introduce vocabulary, notation and fundamental concepts before using them in oth
 
 A learner encountering a new card should not need to guess the meaning of an unfamiliar technical term.
 
-Use spaced retrieval of established facts to strengthen their availability from long-term memory. The aim is to reduce the effort of recalling foundational knowledge when tackling a dependent concept, leaving more working-memory capacity for the new idea. For practical skills, verify fluency through independent practice as well as recall. Follow the [Prerequisite Check](https://github.com/JohannesKnecht/prerequisite_check) for readiness decisions.
+Use spaced retrieval of established facts to strengthen their availability from long-term memory. The aim is to reduce the effort of recalling foundational knowledge when tackling a dependent concept, leaving more working-memory capacity for the new idea. For practical skills, verify fluency through independent practice as well as recall. Follow [Prerequisite Check](https://github.com/JohannesKnecht/prerequisite_check) to identify the required prior concepts. Individual readiness decisions belong to [OSBLP](https://github.com/JohannesKnecht/OpenScienceBasedLearningPlatform/blob/main/docs/learning-progression.md).
 
 ### 6. Practice skills separately
 
