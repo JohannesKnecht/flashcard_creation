@@ -5,7 +5,8 @@ Write flashcards for fast, precise active recall.
 ## Rules
 
 - **Context first.** Start with the subject, object or relevant condition. Use the term alone for a clear definition request; otherwise specify the intended recall target (e.g. symbol or unit).
-- **Choose the right card type.** A definition card presents a term and asks for its meaning. A statement card presents the name or subject of a fact, rule or theorem and asks the learner to state it. Use a cloze only when one meaningful part is missing.
+- **Choose the right card type.** A definition card presents a term and asks for its meaning. A statement card presents the name or subject of a fact, rule or theorem and asks the learner to state it.
+- **Avoid cloze deletions.** Use them only when absolutely necessary.
 - **One coherent recall target.** A rule, formula or mnemonic can remain intact if its parts belong together. Split independently recallable facts. Avoid unnecessary duplicates.
 - **Use semantic cues.** A learner should recall knowledge from its meaning, not from its position in a list, table or image.
 - **Shortest correct answer.** Use only the words, values or formula required for an accurate, complete answer. The learner must be able to reproduce and grade it in seconds.
